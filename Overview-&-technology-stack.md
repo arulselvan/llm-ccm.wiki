@@ -1,0 +1,1 @@
+LLM CCM is build with following simple architecture
